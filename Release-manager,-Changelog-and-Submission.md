@@ -5,7 +5,7 @@
 - Verify you are running ruby-gems > 3.1.0 (`gem -v`) - if not, update via `gem update --system`
 - Verify you are running Bundler > 2.1.0 (`bundle -v`) - if not, install via `gem install bundler` (if it doesn't work, update via `gem update --system` or `gem update bundler`)
 - Install all dependencies via `bundle install`
-- `.env` file in `fastlane` folder with `GITHUB_TOKEN` variable (`GITHUB_TOKEN="_token_"`) - this is required for fastlane to open a PR in our repo (For more info, check Fastlane [docs](https://docs.fastlane.tools/best-practices/keys/))
+- Verify you have `.env` file in `fastlane` folder with `GITHUB_TOKEN` variable (`GITHUB_TOKEN="_token_"`) - this is required for fastlane to open a PR in our repo (For more info, check Fastlane [docs](https://docs.fastlane.tools/best-practices/keys/))
 
 **Done!**
 
