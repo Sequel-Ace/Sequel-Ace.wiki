@@ -21,6 +21,17 @@
 
 **That's it. 🎉**
 
+### Release attachment naming and tags naming
+
+Release attachments naming:
+- `Sequel-Ace-x.x.x.zip` for releases - there is no reason to append anything
+- `Sequel-Ace-x.x.x-betax.zip` for betas
+- `Sequel-Ace-x.x.x-rcx.zip` for release candidates
+
+Tags naming:
+- `beta/x.x.x-buildNumber` for beta and release candidates
+- `production/x.x.x-buildNumber` - for production
+
 ***
 
 ## FAQ
